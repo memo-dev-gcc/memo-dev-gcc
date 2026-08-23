@@ -2,10 +2,10 @@
 
 # Guillermo Armando Manrique Vasquez
 
-**Computer Science Student at Universidad Nacional de San Agustin**<br>
-Systems | Software | Engineering
+Computer Science Student at Universidad Nacional de San Agustin<br>
+Systems &middot; Software &middot; Engineering
 
-`C/C++` `Linux` `Algorithms` `Embedded Systems`
+**C/C++** &middot; **Linux** &middot; **Algorithms** &middot; **Embedded Systems**
 
 Arequipa, Peru
 
@@ -13,19 +13,22 @@ Arequipa, Peru
 
 ## About
 
-I am passionate about Computer Science and curious about how computers work beneath the abstraction layers. I enjoy learning from first principles: from mathematics and algorithms to memory, operating systems, low-level computing, embedded systems, and artificial intelligence.
+I am passionate about Computer Science and curious about how computers work beneath the abstraction layers. I enjoy learning from first principles, from mathematics and algorithms to memory, operating systems, low-level computing, embedded systems, and artificial intelligence.
 
-## Technical Focus
+## Areas of Focus
 
-| Area | Interests |
-| --- | --- |
-| Systems | Operating systems, memory, and low-level computing |
-| Software | C/C++, algorithms, and problem solving |
-| Hardware | Embedded systems and computer architecture |
-| Research | Mathematics and artificial intelligence |
+**Low-Level Systems**
+Memory, operating systems, computer architecture, and how software meets hardware.
 
-## Exploring
+**Algorithms and Software**
+C/C++, problem solving, efficient design, and the foundations of reliable software.
 
-`Low-Level Systems` `Mathematics` `Operating Systems` `Algorithms` `Embedded Systems` `Artificial Intelligence`
+**Embedded Computing**
+Building and understanding constrained systems that interact with the physical world.
 
-Driven by continuous learning, building, and understanding rather than simply using technology.
+**Mathematics and AI**
+Exploring the mathematical ideas and computational methods behind intelligent systems.
+
+## Currently Exploring
+
+Low-level systems, mathematics, operating systems, algorithms, embedded systems, and artificial intelligence.
